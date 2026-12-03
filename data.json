@@ -85315,6 +85315,11 @@
         "setupdate": "2014-11-19"
     },
     {
+        "code": "9781041473428",
+        "description": "Authority",
+        "setupdate": "2026-12-02"
+    },
+    {
         "code": "9781138881327",
         "description": "Embracing and Managing Change in Tourism",
         "setupdate": "2014-11-19"
@@ -86848,6 +86853,11 @@
         "code": "9780415758772",
         "description": "Negative Theology and Modern French Philosophy",
         "setupdate": "2014-12-12"
+    },
+    {
+        "code": "9781041215363",
+        "description": "Synchronous Generators",
+        "setupdate": "2026-12-02"
     },
     {
         "code": "9780415758864",
@@ -88393,6 +88403,11 @@
         "code": "9780415567336",
         "description": "Rout Hbk of Insurgency & Counterinsurgency",
         "setupdate": "2014-12-18"
+    },
+    {
+        "code": "9781032814919",
+        "description": "Radiation Physics",
+        "setupdate": "2026-12-02"
     },
     {
         "code": "9780415487108",
@@ -293037,11 +293052,6 @@
     {
         "code": "9781138642768",
         "description": "Second Language Task-Based Performance",
-        "setupdate": "2018-06-20"
-    },
-    {
-        "code": "9781138103276",
-        "description": "Cultural Disability Studies in Education",
         "setupdate": "2018-06-20"
     },
     {
@@ -635835,11 +635845,6 @@
         "setupdate": "2024-08-28"
     },
     {
-        "code": "9781617110559",
-        "description": "Occupational Therapy Interventions",
-        "setupdate": "2024-08-28"
-    },
-    {
         "code": "9781617119347",
         "description": "Workplace Concepts for Athletic Trainers",
         "setupdate": "2024-08-28"
@@ -665097,11 +665102,6 @@
     {
         "code": "9781032888521",
         "description": "Crossing Boundaries",
-        "setupdate": "2024-10-16"
-    },
-    {
-        "code": "9781032956985",
-        "description": "Occupational Therapy Interventions",
         "setupdate": "2024-10-16"
     },
     {
@@ -931855,6 +931855,11 @@
         "setupdate": "2026-06-22"
     },
     {
+        "code": "9781009340373",
+        "description": "What Was Shakespeare Really Like?",
+        "setupdate": "2026-10-27"
+    },
+    {
         "code": "9781009235808",
         "description": "Uncertain Warriors",
         "setupdate": "2026-06-22"
@@ -954932,11 +954937,6 @@
     {
         "code": "9781912127184",
         "description": "An Analysis of G.W.F. Hegels Phenomenology of Spirit",
-        "setupdate": "2026-07-31"
-    },
-    {
-        "code": "9781138090651",
-        "description": "Economic Principles for the Hospitality Industry",
         "setupdate": "2026-07-31"
     },
     {
@@ -997145,11 +997145,6 @@
         "setupdate": "2026-10-27"
     },
     {
-        "code": "9780521111058",
-        "description": "Distant Friends & Intimate Enemies",
-        "setupdate": "2026-10-27"
-    },
-    {
         "code": "9781108705240",
         "description": "The Cambridge Companion to Sayyid Ahmad Khan",
         "setupdate": "2026-10-27"
@@ -997162,11 +997157,6 @@
     {
         "code": "9780521843232",
         "description": "The Cambridge History of Jewish Philosophy",
-        "setupdate": "2026-10-27"
-    },
-    {
-        "code": "9780521851480",
-        "description": "The Churches of the Crusader Kingdom of Jerusalem",
         "setupdate": "2026-10-27"
     },
     {
@@ -997332,11 +997322,6 @@
     {
         "code": "9780521875912",
         "description": "The Cambridge Handbook of Linguistic Code-switching",
-        "setupdate": "2026-10-27"
-    },
-    {
-        "code": "9781009340373",
-        "description": "What Was Shakespeare Really Like?",
         "setupdate": "2026-10-27"
     },
     {
@@ -1000833,6 +1000818,16 @@
         "code": "9781032831459",
         "description": "Jewish Rescue across the Pyrenees during the Holocaust",
         "setupdate": "2026-11-09"
+    },
+    {
+        "code": "9780521111058",
+        "description": "Distant Friends & Intimate Enemies",
+        "setupdate": "2026-10-27"
+    },
+    {
+        "code": "9780521851480",
+        "description": "The Churches of the Crusader Kingdom of Jerusalem",
+        "setupdate": "2026-10-27"
     },
     {
         "code": "9781041076438",
@@ -1005725,6 +1005720,66 @@
         "setupdate": "2026-12-01"
     },
     {
+        "code": "9781529103434",
+        "description": "THE TO-DO LIST AND OTHER DEBACLES (002)",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781849905237",
+        "description": "DOCTOR WHO FESTIVAL OF DEATH (013)",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9780552159067",
+        "description": "THE SINS OF THE MOTHER (016)",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781138493551",
+        "description": "The Everyday Practice of Chinese Religions",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041215417",
+        "description": "Variable Speed Generators",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041272229",
+        "description": "Artificial Intelligence in Neurofinance & Behavioral Finan",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041286851",
+        "description": "Secondary Traumatic Stress in Teaching",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041316381",
+        "description": "Transactional Analysis with Children",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041240655",
+        "description": "Adaptive Crisis Strategy",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041240624",
+        "description": "Adaptive Crisis Strategy",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041275398",
+        "description": "Fathering or How I Ended Analysis (Again)",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041406365",
+        "description": "Courts as Actors in Global Environmental Politics",
+        "setupdate": "2026-12-02"
+    },
+    {
         "code": "9781032020730",
         "description": "Diversity & Inclusion in the Virtual Organisation",
         "setupdate": "2026-12-01"
@@ -1005785,6 +1005840,36 @@
         "setupdate": "2026-12-01"
     },
     {
+        "code": "9781041473497",
+        "description": "Advances in Aerospace & Energy Systems",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041223290",
+        "description": "Digital Networks & the Transformation of Civil Society",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041218364",
+        "description": "Thinking Evaluatively in Education",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032549606",
+        "description": "The Routledge Companion to George Orwell",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041099093",
+        "description": "Genetics Health & Climate",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041158967",
+        "description": "Latin American Welfare States in Comparative Perspective",
+        "setupdate": "2026-12-02"
+    },
+    {
         "code": "9781032982427",
         "description": "Communication & Development in a Capitalist World",
         "setupdate": "2026-12-01"
@@ -1005795,6 +1005880,76 @@
         "setupdate": "2026-12-01"
     },
     {
+        "code": "9781041535829",
+        "description": "Advances in Aerospace & Energy Systems",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041195115",
+        "description": "Teaching Writing to Secondary English Language Learners",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041216728",
+        "description": "Sensory Evaluation of Foods",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041467250",
+        "description": "Engineering Intelligence",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041196044",
+        "description": "Thinking Evaluatively in Education",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041108870",
+        "description": "Todo va a ir sobre ruedas",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041195085",
+        "description": "Teaching Writing to Secondary English Language Learners",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041108887",
+        "description": "Todo va a ir sobre ruedas",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032593241",
+        "description": "Fabrication for Theatre & Entertainment",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032766331",
+        "description": "The Use of Drawings in Social Change Research",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041080893",
+        "description": "Creating an EPIC Early Writing Environment",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041173731",
+        "description": "Applied Real Estate Law & Practice",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041059288",
+        "description": "Global Medicinal & Food Plants for Cancer",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032593234",
+        "description": "Fabrication for Theatre & Entertainment",
+        "setupdate": "2026-12-02"
+    },
+    {
         "code": "9781032615295",
         "description": "The Routledge Handbook of Philosophy & the Family",
         "setupdate": "2026-12-01"
@@ -1005803,6 +1005958,56 @@
         "code": "9781032153612",
         "description": "The Paradox of Minority Entrepreneurship",
         "setupdate": "2026-12-01"
+    },
+    {
+        "code": "9781041316343",
+        "description": "Transactional Analysis with Children",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041207818",
+        "description": "Applied Real Estate Law & Practice",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041373254",
+        "description": "Successful Sports Club Management",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041446842",
+        "description": "The Morning After",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041443933",
+        "description": "The Inside Story of Communist China",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041002925",
+        "description": "International Law & the Armed Conflict in the Democratic R",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9780415682671",
+        "description": "Dams & Reservoirs under Changing Challenges",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "1746670904026",
+        "description": "Journal of Professional Negligence 42.4",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "1746761604026",
+        "description": "Communications Law 31.4",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "1746763204026",
+        "description": "Immigration Asylum & Nationality Law 40.4",
+        "setupdate": "2026-12-02"
     },
     {
         "code": "9781032892320",
@@ -1005818,5 +1006023,60 @@
         "code": "9781032938271",
         "description": "Queen Marie of Romania",
         "setupdate": "2026-12-01"
+    },
+    {
+        "code": "9781041003458",
+        "description": "The Economic Thought of Alfred Marshall",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032479392",
+        "description": "The Routledge Handbook of Hispanic Applied Linguistics",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032872766",
+        "description": "Exploring Place & Health through Community Health Interven",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041061939",
+        "description": "MOST\u00ae Work Measurement Systems",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032753676",
+        "description": "The Use of Drawings in Social Change Research",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041100096",
+        "description": "Adaptive Polygraphy",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781032803838",
+        "description": "Nutrient Management in Tropical Crops",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041100386",
+        "description": "Critical Transformations in Organizational Communication",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041012887",
+        "description": "Sound Design & Film Narrative",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781041080947",
+        "description": "Creating an EPIC Early Writing Environment",
+        "setupdate": "2026-12-02"
+    },
+    {
+        "code": "9781009448499",
+        "description": "Introduction to Robotics & Perception",
+        "setupdate": "2026-12-02"
     }
 ]
