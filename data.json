@@ -62135,11 +62135,6 @@
         "setupdate": "2014-03-17"
     },
     {
-        "code": "9781009839433",
-        "description": "White Knuckling",
-        "setupdate": "2026-11-18"
-    },
-    {
         "code": "9780415630504",
         "description": "Using Technology to Support Learning and Teaching",
         "setupdate": "2014-03-17"
@@ -597605,6 +597600,11 @@
         "setupdate": "2024-03-26"
     },
     {
+        "code": "9781009255011",
+        "description": "Keynes in Action",
+        "setupdate": "2026-06-22"
+    },
+    {
         "code": "9781032702773",
         "description": "Music of Theology",
         "setupdate": "2024-03-26"
@@ -681748,6 +681748,11 @@
         "code": "9781399170116",
         "description": "A Swarm of Butterflies",
         "setupdate": "2025-02-05"
+    },
+    {
+        "code": "9781108495561",
+        "description": "The Cambridge Global History of Fashion",
+        "setupdate": "2026-10-27"
     },
     {
         "code": "9781472446411",
@@ -904785,6 +904790,11 @@
         "setupdate": "2026-05-06"
     },
     {
+        "code": "9781108495554",
+        "description": "The Cambridge Global History of Fashion",
+        "setupdate": "2026-10-27"
+    },
+    {
         "code": "9781032867298",
         "description": "The Ohno Method \u00ae",
         "setupdate": "2026-05-06"
@@ -918755,11 +918765,6 @@
         "setupdate": "2026-06-01"
     },
     {
-        "code": "9781009201988",
-        "description": "Churchill Chamberlain & Appeasement",
-        "setupdate": "2026-06-01"
-    },
-    {
         "code": "9780521831888",
         "description": "Correspondence of Richardson's Final Years (1755-1761)",
         "setupdate": "2026-06-01"
@@ -931802,11 +931807,6 @@
     {
         "code": "9781316517673",
         "description": "History & Systems of Psychology",
-        "setupdate": "2026-06-22"
-    },
-    {
-        "code": "9781009255011",
-        "description": "Keynes in Action",
         "setupdate": "2026-06-22"
     },
     {
@@ -955705,6 +955705,11 @@
         "setupdate": "2026-07-31"
     },
     {
+        "code": "9780765607942",
+        "description": "Maos Road to Power",
+        "setupdate": "2026-12-07"
+    },
+    {
         "code": "9781032911557",
         "description": "Kith & Kin & the Lived Experience of Persons with Intellec",
         "setupdate": "2026-07-31"
@@ -972273,6 +972278,11 @@
         "code": "9781032966465",
         "description": "The Evolution of Management Accounting",
         "setupdate": "2026-08-26"
+    },
+    {
+        "code": "9781009594653",
+        "description": "Electromagnetism",
+        "setupdate": "2026-12-07"
     },
     {
         "code": "9781041129271",
@@ -996210,16 +996220,6 @@
         "setupdate": "2026-10-27"
     },
     {
-        "code": "9781108495561",
-        "description": "The Cambridge Global History of Fashion",
-        "setupdate": "2026-10-27"
-    },
-    {
-        "code": "9781108495554",
-        "description": "The Cambridge Global History of Fashion",
-        "setupdate": "2026-10-27"
-    },
-    {
         "code": "9781108427050",
         "description": "The Cambridge History of Nationhood & Nationalism",
         "setupdate": "2026-10-27"
@@ -1007608,5 +1007608,680 @@
         "code": "9781032950181",
         "description": "Digital Genres for Academic & Professional Communication",
         "setupdate": "2026-12-03"
+    },
+    {
+        "code": "9780141322407",
+        "description": "CHICKEN SCHOOL (016)",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780141332819",
+        "description": "HARRY AND THE DINOSAURS THE FLYING SAVE! (012)",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780141331362",
+        "description": "SAVING DAISY (010)",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781849905244",
+        "description": "DOCTOR WHO DREAMS OF EMPIRE (014)",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780091928032",
+        "description": "BETTER LATE THAN NEVER (028)",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521101448",
+        "description": "Hist Mod Planetary Physics v3 Box",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521101462",
+        "description": "Hist of Modern Planetary Physics v2",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009522",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009553",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009577",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108024204",
+        "description": "History of the War in the Peninsula & in the South of Fran",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107077027",
+        "description": "Combinatorics Words & Symbolic Dynamics",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108825733",
+        "description": "Floral Diagrams",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009655514",
+        "description": "Corporate War Profiteering & International Law",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107080249",
+        "description": "George Frideric Handel",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009756457",
+        "description": "Hamiltonian Dynamics of the Solar System",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009655477",
+        "description": "Corporate War Profiteering & International Law",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521804523",
+        "description": "The Heads of Religious Houses",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521551144",
+        "description": "Multidimensional Real Analysis v1",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009508",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009515",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108016810",
+        "description": "Ilios",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108024198",
+        "description": "History of the War in the Peninsula & in the South of Fran",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521198455",
+        "description": "Cerebral Microbleeds",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009390194",
+        "description": "Remedies in Australian Private Law",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009334068",
+        "description": "Thresholds of Accusation",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009863131",
+        "description": "From Idolatry to Holiness",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108000345",
+        "description": "Annals of Cambridge",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009560",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009584",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108016803",
+        "description": "Ilios",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108729918",
+        "description": "Citizenship & Residence Sales",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108719988",
+        "description": "The Law & Practice of Peacekeeping",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108000307",
+        "description": "Annals of Cambridge",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108000321",
+        "description": "Annals of Cambridge",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108000338",
+        "description": "Annals of Cambridge",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108024181",
+        "description": "History of the War in the Peninsula & in the South of Fran",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108834490",
+        "description": "Amazons",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780980232790",
+        "description": "Differential Equations & Linear Algebra",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521520737",
+        "description": "Boris Pasternak",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521802710",
+        "description": "The Heads of Religious Houses",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521063791",
+        "description": "Essays in Honor of Kenneth J. Arrow",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521063821",
+        "description": "Essays in Honor of Kenneth J. Arrow",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521829250",
+        "description": "Multidimensional Real Analysis v2",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521093217",
+        "description": "Hist Mod Plantetary Physics v1",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009539",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108009546",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521193870",
+        "description": "The New Global Law",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521567978",
+        "description": "Hobbes: Leviathan",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521441582",
+        "description": "The Vegetative State",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107189638",
+        "description": "Introduction to Quantum Mechanics",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108705981",
+        "description": "Children's Rights & Business",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107128835",
+        "description": "The Fundamentals of Social Research",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521832755",
+        "description": "The Cambridge History of African & Caribbean Literature Vo",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009409957",
+        "description": "Biopolitics and\u00a0Animal Species in Nineteenth-Century\u00a0Liter",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108995610",
+        "description": "How to Create a Language",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009634281",
+        "description": "Writing Politics in Modern Britain",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009535915",
+        "description": "The Political Writings of Abraham Lincoln",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009721462",
+        "description": "Enslaved New World",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009721455",
+        "description": "Enslaved New World",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009541619",
+        "description": "Reshaping Global Value Chains",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009390545",
+        "description": "Incomplete Constitutions & Coordination in Deeply Divided",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108931144",
+        "description": "The Right to Protection from Incitement to Hatred",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009016780",
+        "description": "Evidential Legal Reasoning",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009152730",
+        "description": "The Local Impact of the International Criminal Court",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009553513",
+        "description": "Trials of Sovereignty",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108739597",
+        "description": "Hostages & Human Rights",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108970099",
+        "description": "Human & Non-Human Targets in Armed Conflicts",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009670821",
+        "description": "A Pyramid Approach to Surrogacy Law",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009639033",
+        "description": "Empathy & Artificial Intelligence",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009390507",
+        "description": "Incomplete Constitutions & Coordination in Deeply Divided",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108486729",
+        "description": "Numbers in India's Periphery",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521243353",
+        "description": "The Cambridge History of China",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108415262",
+        "description": "The Global South & Literature",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108833059",
+        "description": "Perceptual Dialectology",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009839433",
+        "description": "White Knuckling",
+        "setupdate": "2026-11-18"
+    },
+    {
+        "code": "9781108964326",
+        "description": "Perceptual Dialectology",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009728904",
+        "description": "Divine & Human Agency in Ancient Greek Thought",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009663717",
+        "description": "Linear Algebra for Data Science",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009694629",
+        "description": "The Eighteenth-Century Manuscript Verse Miscellany",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009728942",
+        "description": "Divine & Human Agency in Ancient Greek Thought",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108816731",
+        "description": "Project Europe",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009863155",
+        "description": "From Idolatry to Holiness",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009627078",
+        "description": "Less Than Victory",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107086517",
+        "description": "Confidence",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009745291",
+        "description": "Diverse Indigenous Knowledge for Sustainability",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009851916",
+        "description": "The Battle for Inner Asia",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781108000314",
+        "description": "Annals of Cambridge",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009694612",
+        "description": "The Eighteenth-Century Manuscript Verse Miscellany",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009599412",
+        "description": "Byron: A Life in Ten Letters",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009564236",
+        "description": "Teaching Stylistics in Higher Education",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009851947",
+        "description": "The Battle for Inner Asia",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009564243",
+        "description": "Teaching Stylistics in Higher Education",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009672320",
+        "description": "Athena's Sisters",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009504782",
+        "description": "A History of East Asia",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009643269",
+        "description": "Waging Peace",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009662895",
+        "description": "Insuring States in an Uncertain World",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009633314",
+        "description": "Cold War Comrades",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009597432",
+        "description": "Christianity at the Crossroads",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009649810",
+        "description": "Coverage Denied",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107011076",
+        "description": "Terrestrial Ecosystem Ecology",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009703734",
+        "description": "Chinese Global Migration",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521130516",
+        "description": "A Literary History of Women's Writing in Britain 1660\u20131789",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521854474",
+        "description": "Vector- & Rodent-Borne Diseases in Europe & North America",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009724371",
+        "description": "Aristophanes of Byzantium & the Lost Works of Aristotle",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009703765",
+        "description": "Chinese Global Migration",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009733793",
+        "description": "What Are the Humanities For?",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009647342",
+        "description": "Theatre as Technology",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009572750",
+        "description": "The Greatest of All Time",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009550543",
+        "description": "The Women Who Threw Corn",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009505284",
+        "description": "There Will Be the Devil to Pay",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009504836",
+        "description": "Emerson's Civil Wars",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009485388",
+        "description": "The Making of the Synoptic Gospels",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009444590",
+        "description": "Three Consuls",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009423168",
+        "description": "God in Moral Experience",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009354073",
+        "description": "Sustainable Development International Law & a Turn to Afri",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009352512",
+        "description": "Corpus of Latin Texts on Papyrus",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009351096",
+        "description": "Corpus of Latin Texts on Papyrus",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009351041",
+        "description": "Corpus of Latin Texts on Papyrus",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009350969",
+        "description": "Corpus of Latin Texts on Papyrus",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009332286",
+        "description": "Corpus of Latin Texts on Papyrus",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009332248",
+        "description": "Corpus of Latin Texts on Papyrus",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009261487",
+        "description": "Catholic Social Teaching in Practice",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009235778",
+        "description": "Uncertain Warriors",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009060936",
+        "description": "She Is Weeping",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107024984",
+        "description": "Conscription Family & the Modern State",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107126879",
+        "description": "Language Sexuality & Education",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781107133006",
+        "description": "Spirituality & the Good Life",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009724357",
+        "description": "Aristophanes of Byzantium & the Lost Works of Aristotle",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781041101161",
+        "description": "Living Literature",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "1472645924026",
+        "description": "[2026] 3 FCR 8",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781843116554",
+        "description": "Risk Management in Port Operations Logistics & Supply Cha",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780521851916",
+        "description": "Building a Successful Career in Scientific Research",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009790147",
+        "description": "Introduction to Green's Function Methods in Many-Body Phys",
+        "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781009201988",
+        "description": "Churchill Chamberlain & Appeasement",
+        "setupdate": "2026-06-01"
     }
 ]
