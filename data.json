@@ -917155,11 +917155,6 @@
         "setupdate": "2026-05-25"
     },
     {
-        "code": "9781108835299",
-        "description": "The Intellectual World of Late Antique Christianity",
-        "setupdate": "2026-05-25"
-    },
-    {
         "code": "9781009494304",
         "description": "The Economics of Biodiversity",
         "setupdate": "2026-05-25"
@@ -918765,6 +918760,11 @@
         "setupdate": "2026-06-01"
     },
     {
+        "code": "9780521190084",
+        "description": "The Cambridge World History",
+        "setupdate": "2026-08-03"
+    },
+    {
         "code": "9780521831888",
         "description": "Correspondence of Richardson's Final Years (1755-1761)",
         "setupdate": "2026-06-01"
@@ -919533,6 +919533,11 @@
         "code": "9781032910321",
         "description": "Conflict Sensitivity in Development Humanitarian & Peaceb",
         "setupdate": "2026-06-02"
+    },
+    {
+        "code": "9781041117131",
+        "description": "Supporting International Mobility Programs",
+        "setupdate": "2026-12-09"
     },
     {
         "code": "9781032937021",
@@ -958680,11 +958685,6 @@
         "setupdate": "2026-08-03"
     },
     {
-        "code": "9780521190084",
-        "description": "The Cambridge World History",
-        "setupdate": "2026-08-03"
-    },
-    {
         "code": "9780521192460",
         "description": "The Cambridge World History",
         "setupdate": "2026-08-03"
@@ -994675,6 +994675,11 @@
         "setupdate": "2026-10-27"
     },
     {
+        "code": "9781108835299",
+        "description": "The Intellectual World of Late Antique Christianity",
+        "setupdate": "2026-05-25"
+    },
+    {
         "code": "9781107109896",
         "description": "A History of Modern Psychology",
         "setupdate": "2026-10-27"
@@ -1007645,6 +1007650,16 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9781787466159",
+        "description": "THE BROKEN HEARTS HONEYMOON (002)",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041117155",
+        "description": "Supporting International Mobility Programs",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9780521101448",
         "description": "Hist Mod Planetary Physics v3 Box",
         "setupdate": "2026-12-07"
@@ -1007705,9 +1007720,54 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9781784756987",
+        "description": "THE LIVERPOOL ROSE (008)",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781785037634",
+        "description": "YOU KNOW IT MAKES SENSE (002)",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9780521804523",
         "description": "The Heads of Religious Houses",
         "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9780241987018",
+        "description": "THE SPYMASTER OF BAGHDAD (002)",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9780415255387",
+        "description": "Relativity",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041403876",
+        "description": "Causal Inference in Marketing 2 Vol Set",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041403883",
+        "description": "Causal Inference in Marketing 2 Vol Set",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041375791",
+        "description": "Physical Education in Practice",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041289746",
+        "description": "Debating Planetary Politics",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041401933",
+        "description": "Digital Transformation in Higher Education",
+        "setupdate": "2026-12-09"
     },
     {
         "code": "9780521551144",
@@ -1007755,9 +1007815,79 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9781041346432",
+        "description": "Organizational Coaching for a Complex World",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041167723",
+        "description": "The Conscious Therapeutic Alliance",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041248736",
+        "description": "Designing Spaces for Inclusive Movement",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041362562",
+        "description": "Practical Monte Carlo Simulation in GMP Manufacturing & Co",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041374121",
+        "description": "Human Factors & Safety in Emerging Unmanned Aircraft Syste",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041386063",
+        "description": "Discrete Associated-Kernels for Smoothings",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041142317",
+        "description": "Artificial Distributed Intelligence Techniques with Applic",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9781108000345",
         "description": "Annals of Cambridge",
         "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781041275589",
+        "description": "Theorizing Violence in African Literature Politics & Phil",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041320753",
+        "description": "Debating Planetary Politics",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041328988",
+        "description": "Anomalous Form & the Augustan Poet",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041235422",
+        "description": "Compositional Data Analysis in Practice",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041365709",
+        "description": "Women Space & Resurgence in Indigenous Feminist Writing",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041362609",
+        "description": "Practical Monte Carlo Simulation in GMP Manufacturing & Co",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041379089",
+        "description": "Rewriting Cancer",
+        "setupdate": "2026-12-09"
     },
     {
         "code": "9781108009560",
@@ -1007785,6 +1007915,21 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9789048569410",
+        "description": "Translation & Polyglossia in Early Modern English Literatu",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9789048564842",
+        "description": "Before Modern Manga",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041374510",
+        "description": "Physical Education in Practice",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9781108000307",
         "description": "Annals of Cambridge",
         "setupdate": "2026-12-07"
@@ -1007808,6 +1007953,41 @@
         "code": "9781108834490",
         "description": "Amazons",
         "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781041229766",
+        "description": "Machine Learning Methods for Scientific Data Compression",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041230762",
+        "description": "Compositional Data Analysis in Practice",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041346425",
+        "description": "Organizational Coaching for a Complex World",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041349709",
+        "description": "Preserving Context & Standardizing Physical & Digital Arch",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041452355",
+        "description": "A Chinese Childhood",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041369943",
+        "description": "Deep Dictionary Learning",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041223535",
+        "description": "Verification in Nuclear Disarmament & Non-Proliferation",
+        "setupdate": "2026-12-09"
     },
     {
         "code": "9780980232790",
@@ -1008060,6 +1008240,21 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9780750682350",
+        "description": "Agile Information Systems",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9780367356071",
+        "description": "Foucauldian Philosophy & Implications for Educational Rese",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032732411",
+        "description": "Towards Principles for Responsible Futures",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9781009694612",
         "description": "The Eighteenth-Century Manuscript Verse Miscellany",
         "setupdate": "2026-12-07"
@@ -1008265,9 +1008460,39 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9780367693800",
+        "description": "Contradictions of Freedom",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032772134",
+        "description": "African Writing & the Double Bind of Globality",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032782478",
+        "description": "A Critical Introduction to Environmental Communication",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032782485",
+        "description": "A Critical Introduction to Environmental Communication",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041131151",
+        "description": "Malaysia\u2019s China Policy since 1974",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9781041101161",
         "description": "Living Literature",
         "setupdate": "2026-12-07"
+    },
+    {
+        "code": "9781032692128",
+        "description": "Computation with Linear Algebraic Groups",
+        "setupdate": "2026-12-09"
     },
     {
         "code": "1472645924026",
@@ -1008285,13 +1008510,73 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9781032874289",
+        "description": "Memoryscapes & Peace",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041167754",
+        "description": "The Conscious Therapeutic Alliance",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032945552",
+        "description": "Sly Proximities",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9780367693817",
+        "description": "Contradictions of Freedom",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041139423",
+        "description": "Counterterrorism as a Gendered Institution",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9781009790147",
         "description": "Introduction to Green's Function Methods in Many-Body Phys",
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9781041206262",
+        "description": "Lifes Hidden Catalyst",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781041205081",
+        "description": "World Yearbook of Education 2027",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032311043",
+        "description": "Cultural Heritage in the Middle East & North Africa",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032945668",
+        "description": "Sly Proximities",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032781938",
+        "description": "Routledge Handbook of the Filipino Diaspora",
+        "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781032541822",
+        "description": "The Routledge Companion to Media & Memory",
+        "setupdate": "2026-12-09"
+    },
+    {
         "code": "9781009201988",
         "description": "Churchill Chamberlain & Appeasement",
         "setupdate": "2026-06-01"
+    },
+    {
+        "code": "9780582254992",
+        "description": "Refined Large Deviation Limit Theorems",
+        "setupdate": "2026-12-09"
     }
 ]
