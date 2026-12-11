@@ -62420,6 +62420,11 @@
         "setupdate": "2014-03-21"
     },
     {
+        "code": "9780521520744",
+        "description": "Boris Pasternak 2 Vols Set",
+        "setupdate": "2026-12-10"
+    },
+    {
         "code": "9781041334781",
         "description": "Relational Foundations",
         "setupdate": "2026-08-17"
@@ -88478,6 +88483,11 @@
         "code": "9780415630498",
         "description": "Using Technology to Support Learning and Teaching",
         "setupdate": "2014-12-18"
+    },
+    {
+        "code": "9780415138857",
+        "description": "The Death of Rural England",
+        "setupdate": "2022-01-24"
     },
     {
         "code": "9780415630566",
@@ -401837,11 +401847,6 @@
     {
         "code": "9780415137317",
         "description": "Dynamic Society",
-        "setupdate": "2022-01-24"
-    },
-    {
-        "code": "9780415138857",
-        "description": "Death of Rural England",
         "setupdate": "2022-01-24"
     },
     {
@@ -921635,11 +921640,6 @@
         "setupdate": "2026-06-03"
     },
     {
-        "code": "9781032935706",
-        "description": "Electronic Design Automation for IC Implementation Circui",
-        "setupdate": "2026-06-03"
-    },
-    {
         "code": "9781032873480",
         "description": "Learning from Queer & Trans Studies",
         "setupdate": "2026-06-03"
@@ -922628,11 +922628,6 @@
         "code": "9781138027794",
         "description": "Drought Research & Science-Policy Interfacing",
         "setupdate": "2026-06-10"
-    },
-    {
-        "code": "9781041349624",
-        "description": "Knowledge & Its Pretenders",
-        "setupdate": "2026-11-03"
     },
     {
         "code": "9781420054576",
@@ -971815,11 +971810,6 @@
         "setupdate": "2026-10-05"
     },
     {
-        "code": "9781041349655",
-        "description": "Knowledge & Its Pretenders",
-        "setupdate": "2026-11-03"
-    },
-    {
         "code": "9781041008873",
         "description": "Climate Change Migration & the Global Search for Home",
         "setupdate": "2026-08-10"
@@ -1007650,6 +1007640,11 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9780753540886",
+        "description": "A WOLF CALLED ROMEO (015)",
+        "setupdate": "2026-12-10"
+    },
+    {
         "code": "9781787466159",
         "description": "THE BROKEN HEARTS HONEYMOON (002)",
         "setupdate": "2026-12-09"
@@ -1007658,6 +1007653,26 @@
         "code": "9781041117155",
         "description": "Supporting International Mobility Programs",
         "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781846076732",
+        "description": "RUSSIA (015)",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9780521897273",
+        "description": "The Heads of Religious Houses 3 Vol Set",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9781108009782",
+        "description": "A History of Greece",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9781108868693",
+        "description": "Corpus of Latin Texts on Papyrus 6-vol set",
+        "setupdate": "2026-12-10"
     },
     {
         "code": "9780521101448",
@@ -1007720,6 +1007735,16 @@
         "setupdate": "2026-12-07"
     },
     {
+        "code": "9780521594349",
+        "description": "The Cambridge History of African and Caribbean 2 Vol Set",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9780521736893",
+        "description": "Essays Honor Kenneth J. Arrow 3 Vol Set",
+        "setupdate": "2026-12-10"
+    },
+    {
         "code": "9781784756987",
         "description": "THE LIVERPOOL ROSE (008)",
         "setupdate": "2026-12-09"
@@ -1007728,6 +1007753,31 @@
         "code": "9781785037634",
         "description": "YOU KNOW IT MAKES SENSE (002)",
         "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9780521829304",
+        "description": "Multidimensional Real Anl 2 Vol Set",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9781032935706",
+        "description": "Electronic Design Automation Volume 2",
+        "setupdate": "2026-06-03"
+    },
+    {
+        "code": "9781041349655",
+        "description": "Knowledge & Its Pretenders - Klein",
+        "setupdate": "2026-11-03"
+    },
+    {
+        "code": "9781041349624",
+        "description": "Knowledge & Its Pretenders - Freud",
+        "setupdate": "2026-11-03"
+    },
+    {
+        "code": "9781041345091",
+        "description": "Co-Creating Educational Solutions through Researcher-Pract",
+        "setupdate": "2026-12-10"
     },
     {
         "code": "9780521804523",
@@ -1007850,6 +1007900,21 @@
         "setupdate": "2026-12-09"
     },
     {
+        "code": "9780521744508",
+        "description": "Hist Modern Planetary Physic PB Set",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9781108016797",
+        "description": "Ilios 2Vol set",
+        "setupdate": "2026-12-10"
+    },
+    {
+        "code": "9781108024242",
+        "description": "History of the War in the Peninsula and in the S 6 Vol Set",
+        "setupdate": "2026-12-10"
+    },
+    {
         "code": "9781108000345",
         "description": "Annals of Cambridge",
         "setupdate": "2026-12-07"
@@ -1007920,6 +1007985,11 @@
         "setupdate": "2026-12-09"
     },
     {
+        "code": "9781108000291",
+        "description": "Annals of Cambridge 5 Vols Set",
+        "setupdate": "2026-12-10"
+    },
+    {
         "code": "9789048564842",
         "description": "Before Modern Manga",
         "setupdate": "2026-12-09"
@@ -1007983,6 +1008053,11 @@
         "code": "9781041369943",
         "description": "Deep Dictionary Learning",
         "setupdate": "2026-12-09"
+    },
+    {
+        "code": "9781846198830",
+        "description": "Developing Leadership Skills for Health & Social Care Prof",
+        "setupdate": "2026-12-10"
     },
     {
         "code": "9781041223535",
