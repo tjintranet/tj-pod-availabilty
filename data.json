@@ -231625,6 +231625,11 @@
         "setupdate": "2017-05-19"
     },
     {
+        "code": "9781107105874",
+        "description": "British Art & the First World War 1914\u20131924",
+        "setupdate": "2026-07-27"
+    },
+    {
         "code": "9781138664067",
         "description": "Acting Theory & the English Stage 1700-1830 Volume 2",
         "setupdate": "2025-01-17"
@@ -471205,6 +471210,11 @@
         "setupdate": "2022-10-19"
     },
     {
+        "code": "9781108487603",
+        "description": "Animal Suffering & the Darwinian Problem of Evil",
+        "setupdate": "2026-05-18"
+    },
+    {
         "code": "9781032220741",
         "description": "On History",
         "setupdate": "2022-10-19"
@@ -695780,6 +695790,11 @@
         "setupdate": "2020-01-03"
     },
     {
+        "code": "9781107030954",
+        "description": "Fighting the People's War",
+        "setupdate": "2026-08-03"
+    },
+    {
         "code": "9780752448381",
         "description": "Billingham",
         "setupdate": "2019-03-21"
@@ -698323,6 +698338,11 @@
         "code": "9780752462875",
         "description": "BBH - Bury St Edmunds",
         "setupdate": "2019-11-11"
+    },
+    {
+        "code": "9780521531801",
+        "description": "The Cambridge History of Seventeenth-Century Phi 2 Vol Set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9780752462899",
@@ -908320,11 +908340,6 @@
         "setupdate": "2026-05-18"
     },
     {
-        "code": "9781108487603",
-        "description": "Animal Suffering & the Darwinian Problem of Evil",
-        "setupdate": "2026-05-18"
-    },
-    {
         "code": "9781108489850",
         "description": "Church & State in Spanish Italy",
         "setupdate": "2026-05-18"
@@ -952505,11 +952520,6 @@
         "setupdate": "2026-07-27"
     },
     {
-        "code": "9781107105874",
-        "description": "British Art & the First World War 1914\u20131924",
-        "setupdate": "2026-07-27"
-    },
-    {
         "code": "9781107158474",
         "description": "The Ideology of Creole Revolution",
         "setupdate": "2026-07-27"
@@ -958377,11 +958387,6 @@
     {
         "code": "9781107103382",
         "description": "A History of American Working-Class Literature",
-        "setupdate": "2026-08-03"
-    },
-    {
-        "code": "9781107030954",
-        "description": "Fighting the People's War",
         "setupdate": "2026-08-03"
     },
     {
@@ -996435,6 +996440,11 @@
         "setupdate": "2026-10-27"
     },
     {
+        "code": "9781107088474",
+        "description": "The Political Writings of Alexander Hamilton 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781107133082",
         "description": "Bayesian Models for Astrophysical Data",
         "setupdate": "2026-10-27"
@@ -997615,6 +997625,11 @@
         "setupdate": "2026-10-27"
     },
     {
+        "code": "9781107601215",
+        "description": "The Letters of King George IV 1812-1830 3 Vols Set",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9780521116770",
         "description": "The Cambridge History of Chinese Literature 2vols HB Set",
         "setupdate": "2026-10-27"
@@ -997628,6 +997643,11 @@
         "code": "9780521172592",
         "description": "Measurement Moral Judgment 2v Set",
         "setupdate": "2026-10-27"
+    },
+    {
+        "code": "9781107603059",
+        "description": "Anglo-Saxon Charters in the Vernacular 3 Vol Set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9780521701525",
@@ -997653,6 +997673,16 @@
         "code": "9780521897617",
         "description": "The European Company 2vols Hb Set",
         "setupdate": "2026-10-27"
+    },
+    {
+        "code": "9781107695009",
+        "description": "Heliophysics 3 vol set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108017350",
+        "description": "Ancient Marbles in Great Britain 2 Vol Set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781107017214",
@@ -997703,6 +997733,16 @@
         "code": "9781316616956",
         "description": "The Cambridge Handbook of Cyber Behavior 2vols PB Set",
         "setupdate": "2026-10-27"
+    },
+    {
+        "code": "9781108017527",
+        "description": "Primitive Culture 2 Vols set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041033813",
+        "description": "Online & Blended Postsecondary Learning",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781032894843",
@@ -997760,9 +997800,29 @@
         "setupdate": "2026-10-27"
     },
     {
+        "code": "9781108006309",
+        "description": "Vom Roroima zum Orinoco 5 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108006965",
+        "description": "Epistulae Ortelianae 2 Vol set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108012348",
+        "description": "The History of Rome 3 Vol set",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9789492701596",
         "description": "Towards a Realist Conception of Theology",
         "setupdate": "2026-10-29"
+    },
+    {
+        "code": "9781108014861",
+        "description": "A History of the Inquisition of the Middle Ages 3 Vols set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781032628806",
@@ -997800,6 +997860,26 @@
         "setupdate": "2026-10-29"
     },
     {
+        "code": "9781108017701",
+        "description": "The Paston Letters A.D. 1422\u20131509 6 Vols et",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108017879",
+        "description": "Life Letters and Journals of Sir Charles Lyell B 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108018173",
+        "description": "The Tomb of Tut-Ankh-Amen 3 Vols Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108018920",
+        "description": "Strictures on the Modern System of Female Educat 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9789056991210",
         "description": "UVB Instrumentation & Applications",
         "setupdate": "2026-10-29"
@@ -997813,6 +997893,21 @@
         "code": "9789026500435",
         "description": "Collected Letters Van Leeuwenhoek Volume 4",
         "setupdate": "2026-10-29"
+    },
+    {
+        "code": "9781108019422",
+        "description": "Cartulaire de l'Abbaye de Saint-P\u00e8re de Chartre 2 Vols Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108019514",
+        "description": "Cartulaire de l'Abbaye de Saint-Victor de Marsei 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041102380",
+        "description": "Police Social Work",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781032778273",
@@ -997845,6 +997940,66 @@
         "setupdate": "2026-10-29"
     },
     {
+        "code": "9781108019996",
+        "description": "Cartulaire de l'Abbaye de Saint-Aubin d'Angers 3 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108020022",
+        "description": "The History of the Rise Progress and Accomplishm 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108020091",
+        "description": "George Eliot's Life as Related in her Letters an 3 Vol set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108020527",
+        "description": "The Life of Charlotte Bront\u00eb 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108021197",
+        "description": "Life and Letters of Berlioz 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108022156",
+        "description": "A History of England 6 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108025102",
+        "description": "The Life of William Wilberforce 5 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108029155",
+        "description": "Spiritualism 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108032186",
+        "description": "Electromagnetic Theory 3 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108032599",
+        "description": "Oeuvres de Desargues 2Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108034838",
+        "description": "The Salon of Madame Necker 2 Vols Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108040907",
+        "description": "A System of Logic Ratiocinative and Inductive 2 Vol set",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781032305103",
         "description": "Dams Safety & Society",
         "setupdate": "2026-10-28"
@@ -997868,6 +998023,21 @@
         "code": "9781108005449",
         "description": "Scientific Papers",
         "setupdate": "2026-12-11"
+    },
+    {
+        "code": "9781108050425",
+        "description": "G. Lejeune Dirichlet's Werke 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108051583",
+        "description": "The Historians of the Church of York and its Arc 3 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108051842",
+        "description": "My Autobiography and Reminiscences 3 Vol Set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781032040431",
@@ -997930,9 +998100,59 @@
         "setupdate": "2026-10-29"
     },
     {
+        "code": "9781108060707",
+        "description": "The Laws of Plato 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108062862",
+        "description": "Lectures on the Science of Language 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108062879",
+        "description": "A History of Greek Mathematics 2 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108064767",
+        "description": "The Life of Ludwig van Beethoven 3Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032936659",
+        "description": "Mental Health Promotion & the ABC Approach",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041158011",
+        "description": "Psychoanalytic Listening & Poetry",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041082842",
+        "description": "Artificial Intelligence-driven Informatics & Medical Inter",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781848727106",
         "description": "Language Production Sublexical Lexical & Supralexical In",
         "setupdate": "2026-10-29"
+    },
+    {
+        "code": "9781108073257",
+        "description": "The Secret Doctrine 3Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108074407",
+        "description": "Samuel F.B. Morse 2Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108077231",
+        "description": "Reliques of Ancient English Poetry 3 Vol Set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781032025131",
@@ -998095,6 +998315,11 @@
         "setupdate": "2026-10-29"
     },
     {
+        "code": "9781108080255",
+        "description": "Travels in Upper and Lower Egypt 3 Vol Set",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781003863595",
         "description": "Indian Archaeology After Independence",
         "setupdate": "2026-10-28"
@@ -998243,6 +998468,11 @@
         "code": "9781611329711",
         "description": "The Science of Human Origins",
         "setupdate": "2026-10-29"
+    },
+    {
+        "code": "9781108668200",
+        "description": "Explorations in Latin Literature 2 Vol set",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781583917299",
@@ -1008725,14 +1008955,29 @@
         "setupdate": "2026-12-11"
     },
     {
-        "code": "9781107028821",
-        "description": "Planetary Rings",
-        "setupdate": "2026-12-12"
+        "code": "9781009243902",
+        "description": "Functional Analysis",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009438698",
+        "description": "A History of the Mexican Novel",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041136118",
+        "description": "Coping with Being a Carer",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781009780391",
         "description": "Montesquieu & His World",
         "setupdate": "2026-12-11"
+    },
+    {
+        "code": "9781009557054",
+        "description": "Reasoning about Gossip",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781107042933",
@@ -1008785,6 +1009030,11 @@
         "setupdate": "2026-12-11"
     },
     {
+        "code": "9781009565264",
+        "description": "Mobilising the Australian Army",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781108020503",
         "description": "The Life of Charlotte Bront\u00eb",
         "setupdate": "2026-12-11"
@@ -1008828,6 +1009078,11 @@
         "code": "9781108025058",
         "description": "The Life of William Wilberforce",
         "setupdate": "2026-12-11"
+    },
+    {
+        "code": "9781108083072",
+        "description": "History of Babylonia & Assyria",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781108022118",
@@ -1008995,9 +1009250,49 @@
         "setupdate": "2026-12-11"
     },
     {
+        "code": "9781108046312",
+        "description": "I libri commemoriali della Republica di Venezia",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108424141",
+        "description": "The Last Temptation",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781047774529",
+        "description": "Behind the Veil of Mainstream Economics",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781047768375",
+        "description": "Being with the Dead",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781047769693",
+        "description": "Art Gallery Visibility Theorems",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781316629109",
         "description": "Managing Complications in Paediatric Anaesthesia",
         "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781041327813",
+        "description": "Resonance Theory & Digital Games",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041263128",
+        "description": "Contemporary Literary Studies & Bourdieu\u2019s Legacy",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041361848",
+        "description": "Worlds Coordinated with Cosmic Muons",
+        "setupdate": "2026-12-14"
     },
     {
         "code": "9781108006941",
@@ -1010420,6 +1010715,536 @@
         "setupdate": "2026-12-11"
     },
     {
+        "code": "9781107006669",
+        "description": "Compositional Artifice in the Music of Henry Purcell",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107001015",
+        "description": "Modern British Drama on Screen",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108844130",
+        "description": "The Dravidian Model",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108427555",
+        "description": "The Transforming Power of Cultural Rights",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032623597",
+        "description": "The Routledge Companion to Young Adult Literature",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041274384",
+        "description": "Educational Expansion & the Promise of Social Mobility in",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032946092",
+        "description": "Mental Health Promotion & the ABC Approach",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041144274",
+        "description": "Mindfully Rational",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041367871",
+        "description": "Natural Selection Teleology & Theism",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032397849",
+        "description": "Personality Assessment",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032771229",
+        "description": "The Routledge International Handbook of Disability Studies",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108012928",
+        "description": "Danish Arctic Expeditions 1605 to 1620",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781047768412",
+        "description": "Being with the Dead",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781047774512",
+        "description": "Behind the Veil of Mainstream Economics",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781047769655",
+        "description": "Art Gallery Visibility Theorems",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009733267",
+        "description": "The Cambridge Handbook of Sleep Theories & Models",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009733298",
+        "description": "The Cambridge Handbook of Sleep Theories & Models",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521519977",
+        "description": "Military Effectiveness",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521425896",
+        "description": "Military Effectiveness",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521425919",
+        "description": "Military Effectiveness",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009098632",
+        "description": "The Cambridge Handbook of Language Contact",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009098649",
+        "description": "The Cambridge Handbook of Language Contact",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108043250",
+        "description": "I libri commemoriali della Republica di Venezia",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108043625",
+        "description": "Nicephori Gregorae Byzantina historia",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108043632",
+        "description": "Nicephori Gregorae Byzantina historia",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108043649",
+        "description": "Nicephori Gregorae Byzantina historia",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108083089",
+        "description": "History of Babylonia & Assyria",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521876438",
+        "description": "Fundamentals of Polymer-Clay Nanocomposites",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521674416",
+        "description": "Operative Surgery Vivas for MRCS",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107156944",
+        "description": "Feral Animals in the American South",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107091610",
+        "description": "Planetary Sciences",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108472517",
+        "description": "Inside Tunisia's al-Nahda",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521766609",
+        "description": "Family Life in the Ottoman Mediterranean",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108481267",
+        "description": "Leaf Optical Properties",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108477888",
+        "description": "Virtue & Meaning",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108492324",
+        "description": "Apollonius Rhodius Herodotus & Historiography",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009158381",
+        "description": "Business & Human Rights",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009338424",
+        "description": "Introduction to Quantum Mechanics",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009687676",
+        "description": "Family Law",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009600415",
+        "description": "Research in the Cloud",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009600392",
+        "description": "Research in the Cloud",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009865791",
+        "description": "Economy of Revolution",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009855464",
+        "description": "K\u00e2n\u00fbn",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009753685",
+        "description": "Hegel on the Authority of Reason",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009759892",
+        "description": "Higher Education in the Arab Region",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009715775",
+        "description": "Shell Artefacts",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009698603",
+        "description": "Daughters of Democracy",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009666596",
+        "description": "Body of Wisdom",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009855570",
+        "description": "K\u00e2n\u00fbn",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009694186",
+        "description": "Making America a Democracy Again",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108425834",
+        "description": "Miniature & the English Imagination",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781316519301",
+        "description": "Notes on the Brown-Douglas-Fillmore Theorem",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108402101",
+        "description": "Kashmir",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108748513",
+        "description": "The \u2018Early Medieval' Origins of India",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108826662",
+        "description": "Deceptive Majority",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108844154",
+        "description": "Marx in the Anthropocene",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032492070",
+        "description": "Designing Multispecies Neighbourhoods in Urban Seascapes",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032777405",
+        "description": "Microcontinuum Theories",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041302865",
+        "description": "Integrated Approaches for Sustainability in the Built Envi",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041250760",
+        "description": "Young People & Precarious Labour Markets",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041409779",
+        "description": "Naval History 1850-Present",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041409847",
+        "description": "Naval History 1850-Present",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041264873",
+        "description": "Lead Where You Stand",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041232780",
+        "description": "Child Inclusive Shared Parenting in Private Law",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041241348",
+        "description": "Neurological Conditions in Pregnancy & Postpartum",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041375999",
+        "description": "Close to Experience",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009546645",
+        "description": "Understanding the Dynamics of Inequality for Growth & Deve",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009866491",
+        "description": "Human Rights for the Data Society",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009666572",
+        "description": "Body of Wisdom",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009753715",
+        "description": "Hegel on the Authority of Reason",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009865814",
+        "description": "Economy of Revolution",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009694216",
+        "description": "Making America a Democracy Again",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009715751",
+        "description": "Shell Artefacts",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009759878",
+        "description": "Higher Education in the Arab Region",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009698634",
+        "description": "Daughters of Democracy",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009546591",
+        "description": "Understanding the Dynamics of Inequality for Growth & Deve",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009642583",
+        "description": "A Historical Archaeology of the Kingdom of Israel Ca. 1000",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009877718",
+        "description": "The Making & Remaking of an Abolitionist",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009759106",
+        "description": "Case Pedagogy in Language Teacher Education for Autonomy",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009642613",
+        "description": "A Historical Archaeology of the Kingdom of Israel Ca. 1000",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009759120",
+        "description": "Case Pedagogy in Language Teacher Education for Autonomy",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009554275",
+        "description": "The Cambridge Companion to Global Cold War Literature",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521875035",
+        "description": "Earth Dynamics",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107002296",
+        "description": "Unravelling Starlight",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107028821",
+        "description": "Planetary Rings",
+        "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781107167841",
+        "description": "Shakespeare's Workplace",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108426558",
+        "description": "English & Empire",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521113663",
+        "description": "Complex Webs",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781108483247",
+        "description": "Samuel Beckett & the Language of Subjectivity",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521863186",
+        "description": "Space & Time in Perception & Action",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521899833",
+        "description": "Surface Diffusion",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521877114",
+        "description": "Ecological Restoration",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521897501",
+        "description": "Adapting Institutions",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521896085",
+        "description": "The Imperial Security State",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107008717",
+        "description": "After Mahler",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107036895",
+        "description": "Everyday Violence in the Irish Civil War",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107026452",
+        "description": "The Medieval Discovery of Nature",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780521822701",
+        "description": "The Social Life of Greylag Geese",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107125902",
+        "description": "Interpreting J. L. Austin",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107136793",
+        "description": "Forced Migration in the Spanish Pacific World",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107060067",
+        "description": "Authority & Expertise in Ancient Scientific Culture",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107068438",
+        "description": "Menander New Comedy & the Visual",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781009554251",
+        "description": "The Cambridge Companion to Global Cold War Literature",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781107172302",
+        "description": "The Privatization of Peacekeeping",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041408130",
+        "description": "The Experience of Translating Kunwar Narain\u2019s Poetry",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032706146",
+        "description": "The Yira Folk Across the Congo-Uganda Border",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9780521058001",
         "description": "Science & Civilisation in China",
         "setupdate": "2026-12-12"
@@ -1011100,8 +1011925,38 @@
         "setupdate": "2026-12-12"
     },
     {
+        "code": "9781041033820",
+        "description": "Online & Blended Postsecondary Learning",
+        "setupdate": "2026-12-14"
+    },
+    {
         "code": "9781107012301",
         "description": "Frameworks for Water Law Reform",
         "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781041345107",
+        "description": "Co-Creating Educational Solutions through Researcher-Pract",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041357360",
+        "description": "Worlds Coordinated with Cosmic Muons",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041376002",
+        "description": "Close to Experience",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041101239",
+        "description": "Police Social Work",
+        "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781032499840",
+        "description": "The Experience of Translating Kunwar Narain\u2019s Poetry",
+        "setupdate": "2026-12-14"
     }
 ]
