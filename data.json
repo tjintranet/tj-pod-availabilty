@@ -237705,6 +237705,11 @@
         "setupdate": "2025-01-20"
     },
     {
+        "code": "9781032988382",
+        "description": "Design Unbound",
+        "setupdate": "2026-12-15"
+    },
+    {
         "code": "9780752431215_p1",
         "description": "Yeovil - The Hidden History Plate 1 - 8pp - Art Paper",
         "setupdate": "2017-06-06"
@@ -239553,6 +239558,11 @@
         "code": "9781138421790",
         "description": "Designing Instructional Text",
         "setupdate": "2017-06-15"
+    },
+    {
+        "code": "9781041247883",
+        "description": "Spelling for Life",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781138423305",
@@ -242838,6 +242848,11 @@
         "code": "9781138417151",
         "description": "Changing Geography of Africa and Middle East",
         "setupdate": "2017-06-23"
+    },
+    {
+        "code": "9781041064404",
+        "description": "Images in Crisis",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781138417199",
@@ -503662,11 +503677,6 @@
     {
         "code": "9781774911198",
         "description": "Quality Control in Fruit and Vegetable",
-        "setupdate": "2023-03-03"
-    },
-    {
-        "code": "9781032329239",
-        "description": "Corporate Social Responsibility",
         "setupdate": "2023-03-03"
     },
     {
@@ -1008960,6 +1008970,21 @@
         "setupdate": "2026-12-14"
     },
     {
+        "code": "9781316511206",
+        "description": "Essentials of Atmospheric Science",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009674690",
+        "description": "Health & Physical Education",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009665476",
+        "description": "Clinical Neuroendocrinology",
+        "setupdate": "2026-12-15"
+    },
+    {
         "code": "9781009438698",
         "description": "A History of the Mexican Novel",
         "setupdate": "2026-12-14"
@@ -1008975,6 +1009000,16 @@
         "setupdate": "2026-12-11"
     },
     {
+        "code": "9781316516836",
+        "description": "Whole Atmosphere Science",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009048910",
+        "description": "Essentials of Atmospheric Science",
+        "setupdate": "2026-12-15"
+    },
+    {
         "code": "9781009557054",
         "description": "Reasoning about Gossip",
         "setupdate": "2026-12-14"
@@ -1008983,6 +1009018,26 @@
         "code": "9781107042933",
         "description": "Expansionary Fiscal Contraction",
         "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781009615631",
+        "description": "A Critical Archaeology of Politics",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781107154919",
+        "description": "Martian Impact Craters",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009245098",
+        "description": "Cognition & the Arts",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9780815390596",
+        "description": "Naval History 1850\u2013Present Volumes I and II",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781108006293",
@@ -1009030,9 +1009085,24 @@
         "setupdate": "2026-12-11"
     },
     {
+        "code": "9781032988429",
+        "description": "Design Unbound",
+        "setupdate": "2026-12-15"
+    },
+    {
         "code": "9781009565264",
         "description": "Mobilising the Australian Army",
         "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041241447",
+        "description": "Construction 5.0",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781041268369",
+        "description": "Construction 5.0",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781108020503",
@@ -1009083,6 +1009153,16 @@
         "code": "9781108083072",
         "description": "History of Babylonia & Assyria",
         "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041447184",
+        "description": "Emerging Trends in Evolving Technology",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781041535249",
+        "description": "Emerging Trends in Evolving Technology",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781108022118",
@@ -1009148,6 +1009228,16 @@
         "code": "9781108748667",
         "description": "Rethinking Criminal Justice",
         "setupdate": "2026-12-11"
+    },
+    {
+        "code": "9781409454199",
+        "description": "Project Management",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9780415592390",
+        "description": "Numerical Methods in Geotechnical Engineering",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9780521255882",
@@ -1009220,6 +1009310,11 @@
         "setupdate": "2026-12-11"
     },
     {
+        "code": "9781032329239",
+        "description": "Corporate Social Responsibility & Marketing Ethics",
+        "setupdate": "2023-03-03"
+    },
+    {
         "code": "9781108498340",
         "description": "Divorce & Democracy",
         "setupdate": "2026-12-11"
@@ -1009228,6 +1009323,11 @@
         "code": "9781862301665",
         "description": "WILDFIRE (013)",
         "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781041143246",
+        "description": "Radiotheranostics Two Volume Set",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781316510650",
@@ -1010770,6 +1010870,11 @@
         "setupdate": "2026-12-14"
     },
     {
+        "code": "9781041215462",
+        "description": "Electric Generators Handbook; 2 Volume Set",
+        "setupdate": "2026-12-15"
+    },
+    {
         "code": "9781108012928",
         "description": "Danish Arctic Expeditions 1605 to 1620",
         "setupdate": "2026-12-14"
@@ -1010788,6 +1010893,16 @@
         "code": "9781047769655",
         "description": "Art Gallery Visibility Theorems",
         "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781911214021",
+        "description": "ASYLUM (002)",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9780367691554",
+        "description": "The European World 1500\u20131800",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781009733267",
@@ -1011013,6 +1011128,21 @@
         "code": "9781041250760",
         "description": "Young People & Precarious Labour Markets",
         "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780367023799",
+        "description": "Conservation of Easel Paintings",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9780367547646",
+        "description": "Conservation of Easel Paintings",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781032415802",
+        "description": "Textile Conservation",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781041409779",
@@ -1011243,6 +1011373,11 @@
         "code": "9781032706146",
         "description": "The Yira Folk Across the Congo-Uganda Border",
         "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9781041064411",
+        "description": "Images in Crisis",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9780521058001",
@@ -1011918,6 +1012053,16 @@
         "code": "9781107151918",
         "description": "Genetically Modified Organisms in Developing Countries",
         "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781041434856",
+        "description": "How Sport Brings Us Together",
+        "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9780754605621",
+        "description": "Giordano Bruno Philosopher of the Renaissance",
+        "setupdate": "2026-12-15"
     },
     {
         "code": "9781107000087",
