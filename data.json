@@ -39650,6 +39650,11 @@
         "setupdate": "2025-02-20"
     },
     {
+        "code": "9780753554036",
+        "description": "MAD FRANK'S DIARY (003)",
+        "setupdate": "2026-12-17"
+    },
+    {
         "code": "9780789015112",
         "description": "Between Fathers and Sons",
         "setupdate": "2012-06-13"
@@ -679085,11 +679090,6 @@
         "setupdate": "2024-11-16"
     },
     {
-        "code": "9780815387787",
-        "description": "Big Places Big Plans",
-        "setupdate": "2024-11-16"
-    },
-    {
         "code": "9780815388104",
         "description": "Clintons Foreign Policy in Russia",
         "setupdate": "2024-11-16"
@@ -943140,11 +943140,6 @@
         "setupdate": "2026-07-13"
     },
     {
-        "code": "9781009609913",
-        "description": "Neil MacCormick",
-        "setupdate": "2026-07-13"
-    },
-    {
         "code": "9781107589827",
         "description": "Nine to Five",
         "setupdate": "2026-07-13"
@@ -952545,11 +952540,6 @@
         "setupdate": "2026-07-27"
     },
     {
-        "code": "9781107071261",
-        "description": "Continental Drift",
-        "setupdate": "2026-07-27"
-    },
-    {
         "code": "9781107023437",
         "description": "Handbook on Systemic Risk",
         "setupdate": "2026-07-27"
@@ -957685,11 +957675,6 @@
         "setupdate": "2026-10-22"
     },
     {
-        "code": "9781107031678",
-        "description": "The First World War & German National Identity",
-        "setupdate": "2026-08-03"
-    },
-    {
         "code": "9781107094345",
         "description": "Empires & Exchanges in Eurasian Late Antiquity",
         "setupdate": "2026-08-03"
@@ -958413,6 +958398,11 @@
         "code": "9781107525467",
         "description": "A History of Modern Psychology",
         "setupdate": "2026-08-03"
+    },
+    {
+        "code": "9781108843249",
+        "description": "The Cambridge Guide to Reading Poetry",
+        "setupdate": "2026-08-10"
     },
     {
         "code": "9781009760096",
@@ -970672,11 +970662,6 @@
     {
         "code": "9781316518359",
         "description": "Shakespeare's \u2018Lady Editors'",
-        "setupdate": "2026-08-10"
-    },
-    {
-        "code": "9781108843249",
-        "description": "The Cambridge Guide to Reading Poetry",
         "setupdate": "2026-08-10"
     },
     {
@@ -990120,11 +990105,6 @@
         "setupdate": "2026-10-12"
     },
     {
-        "code": "9781009541190",
-        "description": "Redemption",
-        "setupdate": "2026-10-12"
-    },
-    {
         "code": "9781009606752",
         "description": "African American Political Thought",
         "setupdate": "2026-10-12"
@@ -996492,11 +996472,6 @@
     {
         "code": "9781108482769",
         "description": "The Historical Roots of Political Violence",
-        "setupdate": "2026-10-27"
-    },
-    {
-        "code": "9781108498425",
-        "description": "Voice Quality",
         "setupdate": "2026-10-27"
     },
     {
@@ -1007005,6 +1006980,11 @@
         "setupdate": "2026-12-03"
     },
     {
+        "code": "9781108498425",
+        "description": "Voice Quality",
+        "setupdate": "2026-10-27"
+    },
+    {
         "code": "9781009298889",
         "description": "Chinese as a Second Language",
         "setupdate": "2026-12-03"
@@ -1008945,6 +1008925,11 @@
         "setupdate": "2026-12-09"
     },
     {
+        "code": "9781107071261",
+        "description": "Continental Drift",
+        "setupdate": "2026-07-27"
+    },
+    {
         "code": "9781108005456",
         "description": "Scientific Papers",
         "setupdate": "2026-12-11"
@@ -1009008,6 +1008993,11 @@
         "code": "9781009048910",
         "description": "Essentials of Atmospheric Science",
         "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009541190",
+        "description": "Redemption",
+        "setupdate": "2026-10-12"
     },
     {
         "code": "9781009557054",
@@ -1009343,6 +1009333,16 @@
         "code": "9780241559741",
         "description": "BRITONS THROUGH NEGRO SPECTACLES (004)",
         "setupdate": "2026-12-16"
+    },
+    {
+        "code": "9781107031678",
+        "description": "The First World War & German National Identity",
+        "setupdate": "2026-08-03"
+    },
+    {
+        "code": "9781009609913",
+        "description": "Neil MacCormick",
+        "setupdate": "2026-07-13"
     },
     {
         "code": "9781316510650",
@@ -1011230,6 +1011230,26 @@
         "setupdate": "2026-12-16"
     },
     {
+        "code": "9781032914268",
+        "description": "Twenty-Five Women Who Shaped the World of the Crusades",
+        "setupdate": "2026-12-17"
+    },
+    {
+        "code": "9780415643603",
+        "description": "Encyclopedia of Police Science",
+        "setupdate": "2026-12-17"
+    },
+    {
+        "code": "9780415643597",
+        "description": "Encyclopedia of Police Science",
+        "setupdate": "2026-12-17"
+    },
+    {
+        "code": "9781041457107",
+        "description": "The Market Economy Manifesto",
+        "setupdate": "2026-12-17"
+    },
+    {
         "code": "9780367023799",
         "description": "Conservation of Easel Paintings",
         "setupdate": "2026-12-15"
@@ -1011253,6 +1011273,11 @@
         "code": "9781041200772",
         "description": "AI in Safety Engineering",
         "setupdate": "2026-12-16"
+    },
+    {
+        "code": "9780750687683",
+        "description": "Lighting by Design",
+        "setupdate": "2026-12-17"
     },
     {
         "code": "9781041409779",
@@ -1011488,6 +1011513,11 @@
         "code": "9781041064411",
         "description": "Images in Crisis",
         "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009456647",
+        "description": "Nezhat's Textbook of Minimally Invasive Surgery",
+        "setupdate": "2026-08-11"
     },
     {
         "code": "9780521058001",
