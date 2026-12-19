@@ -676280,11 +676280,6 @@
         "setupdate": "2024-11-16"
     },
     {
-        "code": "9780367168957",
-        "description": "Alaskas Rural Development",
-        "setupdate": "2024-11-16"
-    },
-    {
         "code": "9780367168711",
         "description": "Authoritarian Capitalism",
         "setupdate": "2024-11-16"
@@ -676517,11 +676512,6 @@
     {
         "code": "9780367215712",
         "description": "Vietnamese Communism In Comparative Perspective",
-        "setupdate": "2024-11-16"
-    },
-    {
-        "code": "9780367216160",
-        "description": "Water Resources Management In Latin America And The Caribb",
         "setupdate": "2024-11-16"
     },
     {
@@ -676927,11 +676917,6 @@
     {
         "code": "9780367266998",
         "description": "Sense in Translation",
-        "setupdate": "2024-11-16"
-    },
-    {
-        "code": "9780367302818",
-        "description": "Slavery In South Africa",
         "setupdate": "2024-11-16"
     },
     {
@@ -680665,11 +680650,6 @@
         "setupdate": "2024-11-16"
     },
     {
-        "code": "9781138717312",
-        "description": "Comparative Perspectives on Racism",
-        "setupdate": "2024-11-16"
-    },
-    {
         "code": "9781138724747",
         "description": "Care Management & Community Care",
         "setupdate": "2024-11-16"
@@ -681528,6 +681508,11 @@
         "code": "9781855759756",
         "description": "Contemporary Jungian Clinical Practice",
         "setupdate": "2024-11-16"
+    },
+    {
+        "code": "9781803996349",
+        "description": "Rigged",
+        "setupdate": "2026-12-18"
     },
     {
         "code": "9781855750586",
@@ -936665,11 +936650,6 @@
         "setupdate": "2026-06-29"
     },
     {
-        "code": "9781108424622",
-        "description": "At War's Summit",
-        "setupdate": "2026-06-29"
-    },
-    {
         "code": "9781108428354",
         "description": "Between Depression & Disarmament",
         "setupdate": "2026-06-29"
@@ -941837,11 +941817,6 @@
     {
         "code": "9781009160933",
         "description": "Berlin",
-        "setupdate": "2026-07-13"
-    },
-    {
-        "code": "9781009585767",
-        "description": "Explaining our Actions",
         "setupdate": "2026-07-13"
     },
     {
@@ -1007180,11 +1007155,6 @@
         "setupdate": "2026-12-03"
     },
     {
-        "code": "9781009790109",
-        "description": "Milton Haiti & Revolutionary Tragic Thought",
-        "setupdate": "2026-12-03"
-    },
-    {
         "code": "9781009324533",
         "description": "The Mystery Science & Art of Shadows",
         "setupdate": "2026-12-03"
@@ -1011520,9 +1011490,19 @@
         "setupdate": "2026-08-11"
     },
     {
+        "code": "9781009585767",
+        "description": "Explaining our Actions",
+        "setupdate": "2026-07-13"
+    },
+    {
         "code": "9780521058001",
         "description": "Science & Civilisation in China",
         "setupdate": "2026-12-12"
+    },
+    {
+        "code": "9781108424622",
+        "description": "At War's Summit",
+        "setupdate": "2026-06-29"
     },
     {
         "code": "9780521320214",
@@ -1012203,6 +1012183,11 @@
         "code": "9780754605621",
         "description": "Giordano Bruno Philosopher of the Renaissance",
         "setupdate": "2026-12-15"
+    },
+    {
+        "code": "9781009790109",
+        "description": "Milton Haiti & Revolutionary Tragic Thought",
+        "setupdate": "2026-12-03"
     },
     {
         "code": "9781107000087",
