@@ -573350,11 +573350,6 @@
         "setupdate": "2023-11-03"
     },
     {
-        "code": "9781032538686",
-        "description": "India Nonviolent Freedom Struggle",
-        "setupdate": "2023-11-03"
-    },
-    {
         "code": "9781032228075",
         "description": "Irish in 18c Bordeaux",
         "setupdate": "2023-11-03"
@@ -573597,11 +573592,6 @@
     {
         "code": "9781032569086",
         "description": "Ideology & Conference Interpreting",
-        "setupdate": "2023-11-03"
-    },
-    {
-        "code": "9781032538679",
-        "description": "India Nonviolent Freedom Struggle",
         "setupdate": "2023-11-03"
     },
     {
@@ -608843,11 +608833,6 @@
         "code": "9781032110844",
         "description": "Programming Language Explorations",
         "setupdate": "2024-07-19"
-    },
-    {
-        "code": "9781032283630",
-        "description": "Dictionary 20th Century British Cartoonists",
-        "setupdate": "2024-07-22"
     },
     {
         "code": "9780415359788",
@@ -676280,6 +676265,11 @@
         "setupdate": "2024-11-16"
     },
     {
+        "code": "9781041360384",
+        "description": "Jungian & Neumannian Perspectives on Upper Palaeolithic Ca",
+        "setupdate": "2026-12-19"
+    },
+    {
         "code": "9780367168711",
         "description": "Authoritarian Capitalism",
         "setupdate": "2024-11-16"
@@ -680648,6 +680638,11 @@
         "code": "9781138723993",
         "description": "Black Marks",
         "setupdate": "2024-11-16"
+    },
+    {
+        "code": "9780887386893",
+        "description": "Against Criminology",
+        "setupdate": "2026-12-19"
     },
     {
         "code": "9781138724747",
@@ -971235,6 +971230,11 @@
         "setupdate": "2026-08-10"
     },
     {
+        "code": "9781568810324",
+        "description": "Mathematical Go",
+        "setupdate": "2026-12-19"
+    },
+    {
         "code": "9780521845915",
         "description": "The Texts of Early Greek Philosophy 2 Vol Set",
         "setupdate": "2026-08-10"
@@ -1007155,6 +1007155,11 @@
         "setupdate": "2026-12-03"
     },
     {
+        "code": "9781032283630",
+        "description": "Dictionary of Twentieth-Century British Cartoonists & Cari",
+        "setupdate": "2024-07-22"
+    },
+    {
         "code": "9781009324533",
         "description": "The Mystery Science & Art of Shadows",
         "setupdate": "2026-12-03"
@@ -1009315,6 +1009320,11 @@
         "setupdate": "2026-07-13"
     },
     {
+        "code": "9781032538679",
+        "description": "India\u2019s Nonviolent Freedom Struggle",
+        "setupdate": "2023-11-03"
+    },
+    {
         "code": "9781316510650",
         "description": "Non-motor Parkinson's Disease",
         "setupdate": "2026-12-12"
@@ -1011248,6 +1011258,11 @@
         "code": "9780750687683",
         "description": "Lighting by Design",
         "setupdate": "2026-12-17"
+    },
+    {
+        "code": "9781032538686",
+        "description": "India\u2019s Nonviolent Freedom Struggle",
+        "setupdate": "2023-11-03"
     },
     {
         "code": "9781041409779",
