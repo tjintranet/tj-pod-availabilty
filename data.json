@@ -573360,6 +573360,11 @@
         "setupdate": "2026-11-27"
     },
     {
+        "code": "9781107144637",
+        "description": "General He Yingqin",
+        "setupdate": "2026-08-03"
+    },
+    {
         "code": "9781032228075",
         "description": "Irish in 18c Bordeaux",
         "setupdate": "2023-11-03"
@@ -573603,6 +573608,11 @@
         "code": "9781032569086",
         "description": "Ideology & Conference Interpreting",
         "setupdate": "2023-11-03"
+    },
+    {
+        "code": "9781009779999",
+        "description": "A Medieval Miscellany",
+        "setupdate": "2026-09-26"
     },
     {
         "code": "9781032228082",
@@ -678898,6 +678908,11 @@
         "code": "9780815380825",
         "description": "Colonial Education & India 1781-1945",
         "setupdate": "2024-11-16"
+    },
+    {
+        "code": "9780826463678",
+        "description": "Those Who Play With Fire",
+        "setupdate": "2026-12-22"
     },
     {
         "code": "9780789037442",
@@ -936655,6 +936670,11 @@
         "setupdate": "2026-06-29"
     },
     {
+        "code": "9781138467613",
+        "description": "Welfare in an Idle Society?",
+        "setupdate": "2026-12-22"
+    },
+    {
         "code": "9781108428354",
         "description": "Between Depression & Disarmament",
         "setupdate": "2026-06-29"
@@ -939463,6 +939483,11 @@
         "code": "9780521806565",
         "description": "Plant Genetic Conservation",
         "setupdate": "2026-07-06"
+    },
+    {
+        "code": "9780367302016",
+        "description": "Sanctions And Sanctuary",
+        "setupdate": "2026-12-22"
     },
     {
         "code": "9781108838818",
@@ -958672,11 +958697,6 @@
     {
         "code": "9780521199643",
         "description": "The Cambridge World History",
-        "setupdate": "2026-08-03"
-    },
-    {
-        "code": "9781107144637",
-        "description": "General He Yingqin",
         "setupdate": "2026-08-03"
     },
     {
@@ -982167,11 +982187,6 @@
     {
         "code": "9781009837279",
         "description": "Finding Elizabeth Hitchener (1783\u20131821)",
-        "setupdate": "2026-09-26"
-    },
-    {
-        "code": "9781009779999",
-        "description": "A Medieval Miscellany",
         "setupdate": "2026-09-26"
     },
     {
@@ -1005720,6 +1005735,11 @@
         "setupdate": "2026-11-27"
     },
     {
+        "code": "9781009633314",
+        "description": "Cold War Comrades",
+        "setupdate": "2026-12-07"
+    },
+    {
         "code": "9781009330053",
         "description": "Assembling India's Constitution",
         "setupdate": "2026-11-27"
@@ -1008612,11 +1008632,6 @@
     {
         "code": "9781009662895",
         "description": "Insuring States in an Uncertain World",
-        "setupdate": "2026-12-07"
-    },
-    {
-        "code": "9781009633314",
-        "description": "Cold War Comrades",
         "setupdate": "2026-12-07"
     },
     {
@@ -1012225,6 +1012240,31 @@
         "setupdate": "2026-12-03"
     },
     {
+        "code": "9781032527215",
+        "description": "The Italian Communist Party",
+        "setupdate": "2026-12-22"
+    },
+    {
+        "code": "9781412852906",
+        "description": "The Education of Catholic Americans",
+        "setupdate": "2026-12-22"
+    },
+    {
+        "code": "9780415618441",
+        "description": "Better than Best Practice",
+        "setupdate": "2026-12-22"
+    },
+    {
+        "code": "9780789011817",
+        "description": "New Technologies & Reference Services",
+        "setupdate": "2026-12-22"
+    },
+    {
+        "code": "9780415932325",
+        "description": "Food in the USA",
+        "setupdate": "2026-12-22"
+    },
+    {
         "code": "9781107000087",
         "description": "Religious & Spiritual Experiences",
         "setupdate": "2026-12-12"
@@ -1012263,5 +1012303,10 @@
         "code": "9781032499840",
         "description": "The Experience of Translating Kunwar Narain\u2019s Poetry",
         "setupdate": "2026-12-14"
+    },
+    {
+        "code": "9780860789246",
+        "description": "Science Technology & Learning in the Ottoman Empire",
+        "setupdate": "2026-12-22"
     }
 ]
