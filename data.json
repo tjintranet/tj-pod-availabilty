@@ -927085,11 +927085,6 @@
         "setupdate": "2026-06-15"
     },
     {
-        "code": "9781316515068",
-        "description": "Believing in Dante",
-        "setupdate": "2026-06-15"
-    },
-    {
         "code": "9781108491570",
         "description": "Leong's Manual of Diagnostic Biomarkers for Immunohistolog",
         "setupdate": "2026-06-15"
@@ -970155,6 +970150,11 @@
         "setupdate": "2026-08-10"
     },
     {
+        "code": "9781009277495",
+        "description": "Diodoros of Sicily: Bibliotheke Historike",
+        "setupdate": "2026-11-27"
+    },
+    {
         "code": "9781108843317",
         "description": "Advanced Mechanics of Solids",
         "setupdate": "2026-08-10"
@@ -1005590,11 +1005590,6 @@
         "setupdate": "2026-11-27"
     },
     {
-        "code": "9781009277495",
-        "description": "Diodoros of Sicily: Bibliotheke Historike",
-        "setupdate": "2026-11-27"
-    },
-    {
         "code": "9781009460415",
         "description": "How the World Became a Book in Shakespeare's England",
         "setupdate": "2026-11-27"
@@ -1010203,6 +1010198,11 @@
         "code": "9781009566612",
         "description": "Deep Time Heritage",
         "setupdate": "2026-12-11"
+    },
+    {
+        "code": "9781316515068",
+        "description": "Believing in Dante",
+        "setupdate": "2026-06-15"
     },
     {
         "code": "9781009272711",
